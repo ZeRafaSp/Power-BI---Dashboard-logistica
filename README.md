@@ -173,7 +173,7 @@ Durante o desenvolvimento deste projeto foram aplicados conceitos de:
 
 **José Rafael Santos Pereira**
 
-Analista de Sistemas | Power BI | SQL | Python | Flutter | Business Intelligence
+Analista de dados | Power BI | SQL | Python | Flutter | Business Intelligence
 
 GitHub: https://github.com/ZeRafaSp/
 
